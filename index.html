@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vektor | Compra y venta de joyería</title>
+  <meta name="description" content="Vektor es el marketplace donde compras y vendes joyería nueva y de segunda mano con confianza: oro, plata, diamantes, esmeraldas y relojes." />
+  <meta name="theme-color" content="#14110f" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="scroll-progress" id="progresoScroll" aria-hidden="true"></div>
+
+  <!-- ============ BARRA DE ANUNCIO ============ -->
+  <div class="topbar">
+    <p>Envíos asegurados a toda Colombia · Certificado de autenticidad en piezas con piedras</p>
+  </div>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Vektor, ir al inicio">
+        <span class="logo-mark">◆</span>vektor
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Principal"></nav>
+
+      <div class="header-actions">
+        <label class="search-box">
+          <span class="visually-hidden">Buscar joyas</span>
+          <input type="search" id="buscador" placeholder="Buscar anillos, oro, esmeralda…" autocomplete="off" />
+        </label>
+        <button class="icon-btn" id="temaBtn" type="button" aria-label="Cambiar tema">🌙</button>
+        <button class="icon-btn cart-btn" id="carritoBtn" type="button" aria-label="Abrir carrito">
+          🛒<span class="cart-count" id="carritoCount">0</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Marketplace de joyería</span>
+          <h1>Joyas con historia, <em>listas para ti</em>.</h1>
+          <p>Compra piezas nuevas y de segunda mano de vendedores verificados, o vende las tuyas al precio que merecen.</p>
+          <div class="hero-actions">
+            <a href="#comprar" class="btn btn-primary">Explorar catálogo</a>
+            <a href="#vender" class="btn btn-ghost">Vender una joya</a>
+          </div>
+          <dl class="hero-stats" id="heroStats">
+            <div><dt id="statPiezas">12</dt><dd>Piezas disponibles</dd></div>
+            <div><dt>100%</dt><dd>Vendedores verificados</dd></div>
+            <div><dt>48 h</dt><dd>Revisión de publicaciones</dd></div>
+          </dl>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-frame">
+            <img src="img/hero.svg" alt="Anillo de oro con un diamante sobre fondo oscuro" width="600" height="720" fetchpriority="high" />
+          </div>
+          <span class="float-tag tag-a" aria-hidden="true">Oro 18k</span>
+          <span class="float-tag tag-b" aria-hidden="true">Certificado</span>
+          <span class="float-tag tag-c" aria-hidden="true">Envío asegurado</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FRANJA DE CONFIANZA ============ -->
+    <div class="container">
+      <div class="trust-strip reveal">
+        <span>✓ Vendedores verificados</span>
+        <span>✓ Pago protegido</span>
+        <span>✓ Envío asegurado</span>
+        <span>✓ Certificado de autenticidad</span>
+      </div>
+    </div>
+
+    <!-- ============ CATEGORÍAS ============ -->
+    <section class="section" id="categorias">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Categorías</span>
+          <h2 class="section-title">Encuentra tu pieza ideal</h2>
+        </header>
+        <div class="category-grid" id="categoriasGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CATÁLOGO (COMPRAR) ============ -->
+    <section class="section section-alt" id="comprar">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Comprar</span>
+          <h2 class="section-title">Catálogo de joyería</h2>
+        </header>
+
+        <div class="toolbar reveal">
+          <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+        </div>
+
+        <div class="filter-panel reveal">
+          <label class="filter-field select-wrap">
+            <span>Material</span>
+            <select id="filtroMetal"></select>
+          </label>
+          <label class="filter-field select-wrap">
+            <span>Precio</span>
+            <select id="filtroPrecio"></select>
+          </label>
+          <label class="filter-field select-wrap">
+            <span>Estado</span>
+            <select id="filtroEstado">
+              <option value="todos">Nuevo y usado</option>
+              <option value="nuevo">Solo nuevo</option>
+              <option value="usado">Solo usado</option>
+            </select>
+          </label>
+          <label class="filter-field select-wrap">
+            <span>Ordenar por</span>
+            <select id="orden">
+              <option value="destacados">Destacados</option>
+              <option value="menor">Precio: menor a mayor</option>
+              <option value="mayor">Precio: mayor a menor</option>
+              <option value="nombre">Nombre (A-Z)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="active-filters" id="filtrosActivos" aria-label="Filtros activos"></div>
+        <p class="results-count" id="resultados" aria-live="polite"></p>
+        <div class="product-grid" id="productos"></div>
+        <div class="empty-state" id="vacio" hidden>
+          <p>No encontramos joyas con esos filtros.</p>
+          <button type="button" class="btn btn-ghost" id="vacioLimpiar">Quitar todos los filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO FUNCIONA ============ -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Cómo funciona</span>
+          <h2 class="section-title">Comprar y vender es simple</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">1</span>
+            <h3>Publica o explora</h3>
+            <p>Sube tu joya con fotos, material y precio, o busca entre cientos de piezas verificadas.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">2</span>
+            <h3>Verificamos</h3>
+            <p>Revisamos cada publicación y validamos autenticidad en piezas con piedras y metales preciosos.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">3</span>
+            <h3>Envío asegurado</h3>
+            <p>La pieza viaja con seguro y entrega con firma. Tu dinero se libera cuando confirmas la recepción.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ VENDER ============ -->
+    <section class="section section-alt" id="vender">
+      <div class="container sell-grid">
+        <div class="sell-copy reveal">
+          <span class="eyebrow">Vender</span>
+          <h2 class="section-title">¿Tienes una joya que ya no usas?</h2>
+          <p>Publícala en minutos. Nosotros la revisamos y la mostramos a miles de compradores. Solo cobramos una comisión cuando vendes.</p>
+          <ul class="check-list">
+            <li>Publicación gratuita</li>
+            <li>Comisión de solo 8% al vender</li>
+            <li>Pago protegido y envío asegurado</li>
+          </ul>
+        </div>
+
+        <form class="sell-form reveal" id="formVender" novalidate>
+          <div class="field">
+            <label for="vNombre">Nombre de la pieza</label>
+            <input id="vNombre" name="nombre" type="text" placeholder="Ej: Anillo de oro 18k con rubí" required minlength="4" maxlength="80" />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="vCategoria">Categoría</label>
+              <select id="vCategoria" name="categoria" required></select>
+            </div>
+            <div class="field">
+              <label for="vEstado">Estado</label>
+              <select id="vEstado" name="estado" required>
+                <option value="nuevo">Nuevo</option>
+                <option value="usado">Usado</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="vMaterial">Material</label>
+              <input id="vMaterial" name="material" type="text" placeholder="Oro 18k, plata 925…" required maxlength="40" />
+            </div>
+            <div class="field">
+              <label for="vPrecio">Precio (COP)</label>
+              <input id="vPrecio" name="precio" type="number" min="10000" step="1000" placeholder="1500000" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="vDescripcion">Descripción</label>
+            <textarea id="vDescripcion" name="descripcion" rows="4" placeholder="Cuéntanos sobre la pieza: medidas, estado, certificados…" required minlength="20" maxlength="400"></textarea>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="vVendedor">Tu nombre</label>
+              <input id="vVendedor" name="vendedor" type="text" placeholder="Nombre y apellido" required maxlength="40" />
+            </div>
+            <div class="field">
+              <label for="vCiudad">Ciudad</label>
+              <input id="vCiudad" name="ciudad" type="text" placeholder="Bogotá" required maxlength="30" />
+            </div>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Publicar mi joya</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ OPINIONES ============ -->
+    <section class="section" id="opiniones">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Opiniones</span>
+          <h2 class="section-title">Lo que dice nuestra comunidad</h2>
+        </header>
+        <div class="testimonial-grid" id="testimonios"></div>
+      </div>
+    </section>
+
+    <!-- ============ PREGUNTAS FRECUENTES ============ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <span class="eyebrow">Ayuda</span>
+          <h2 class="section-title">Preguntas frecuentes</h2>
+          <p>Resolvemos las dudas más comunes sobre compras, ventas, envíos y pagos.</p>
+          <div class="faq-help">
+            <strong>¿No encuentras tu respuesta?</strong>
+            <p>Escríbenos y te ayudamos con tu caso.</p>
+            <a class="btn btn-ghost" href="mailto:hola@vektor.co">hola@vektor.co</a>
+          </div>
+        </div>
+        <div class="faq-list" id="faqLista"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo"><span class="logo-mark">◆</span>vektor</a>
+          <p class="footer-text">Compra y vende joyería con confianza. Piezas verificadas, vendedores reales.</p>
+          <form class="newsletter" id="formBoletin" novalidate>
+            <label for="boletinEmail">Recibe nuevas piezas y ofertas</label>
+            <div class="newsletter-row">
+              <input id="boletinEmail" name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required />
+              <button type="submit" class="btn btn-primary">Suscribirme</button>
+            </div>
+            <p class="form-msg" id="boletinMsg" role="status"></p>
+          </form>
+        </div>
+        <nav class="footer-menus" id="footerMenus" aria-label="Pie de página"></nav>
+      </div>
+
+      <ul class="payment-badges" aria-label="Medios de pago previstos">
+        <li>Tarjeta crédito y débito</li>
+        <li>PSE</li>
+        <li>Transferencia</li>
+        <li>Envío asegurado</li>
+      </ul>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Vektor. Todos los derechos reservados.</p>
+        <p>Hecho en Bogotá, Colombia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL DE PRODUCTO ============ -->
+  <dialog class="modal" id="modalProducto" aria-labelledby="modalTitulo">
+    <button class="modal-close" id="modalCerrar" type="button" aria-label="Cerrar">✕</button>
+    <div class="modal-body" id="modalContenido"></div>
+  </dialog>
+
+  <!-- ============ CARRITO LATERAL ============ -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="carrito" aria-label="Carrito de compras">
+    <header class="drawer-head">
+      <h3>Tu carrito</h3>
+      <button class="icon-btn" id="carritoCerrar" type="button" aria-label="Cerrar carrito">✕</button>
+    </header>
+    <div class="drawer-items" id="carritoItems"></div>
+    <footer class="drawer-foot">
+      <div class="totals">
+        <div><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+        <div><span>Envío asegurado</span><strong id="envio">$0</strong></div>
+        <div class="total-row"><span>Total</span><strong id="total">$0</strong></div>
+      </div>
+      <button class="btn btn-primary btn-block" id="pagarBtn" type="button">Finalizar compra</button>
+      <button class="link-btn" id="vaciarBtn" type="button">Vaciar carrito</button>
+    </footer>
+  </aside>
+
+  <button type="button" class="to-top" id="subirBtn" aria-label="Volver arriba">↑</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,387 @@
+{
+  "tienda": {
+    "nombre": "Vektor",
+    "eslogan": "Compra y vende joyería con confianza",
+    "moneda": "COP",
+    "ciudad": "Bogotá, Colombia",
+    "email": "hola@vektor.co",
+    "whatsapp": "+57 300 000 0000",
+    "comision": 0.08
+  },
+  "categorias": [
+    { "id": "anillos", "imagen": "img/categorias/anillos.svg", "nombre": "Anillos", "descripcion": "Compromiso, matrimonio y diseño" },
+    { "id": "collares", "imagen": "img/categorias/collares.svg", "nombre": "Collares", "descripcion": "Cadenas, dijes y gargantillas" },
+    { "id": "pulseras", "imagen": "img/categorias/pulseras.svg", "nombre": "Pulseras", "descripcion": "Esclavas, tennis y brazaletes" },
+    { "id": "aretes", "imagen": "img/categorias/aretes.svg", "nombre": "Aretes", "descripcion": "Topos, argollas y colgantes" },
+    { "id": "relojes", "imagen": "img/categorias/relojes.svg", "nombre": "Relojes", "descripcion": "Clásicos y de colección" }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "imagen": "img/productos/solitario-oro-diamante.svg",
+      "nombre": "Solitario Oro 18k con Diamante",
+      "categoria": "anillos",
+      "material": "Oro 18k",
+      "piedra": "Diamante 0.30 ct",
+      "precio": 4850000,
+      "estado": "nuevo",
+      "stock": 2,
+      "vendedor": "Joyería Aurora",
+      "ciudad": "Bogotá",
+      "descripcion": "Anillo solitario clásico en oro amarillo de 18 quilates con diamante central de 0.30 quilates. Incluye certificado y estuche.",
+      "destacado": true
+    },
+    {
+      "id": 2,
+      "imagen": "img/productos/collar-perlas.svg",
+      "nombre": "Collar Perlas Cultivadas",
+      "categoria": "collares",
+      "material": "Plata 925",
+      "piedra": "Perla cultivada",
+      "precio": 680000,
+      "estado": "nuevo",
+      "stock": 5,
+      "vendedor": "Perlas del Pacífico",
+      "ciudad": "Cali",
+      "descripcion": "Collar de perlas cultivadas de agua dulce con broche en plata 925. Largo de 45 cm.",
+      "destacado": true
+    },
+    {
+      "id": 3,
+      "imagen": "img/productos/pulsera-tennis.svg",
+      "nombre": "Pulsera Tennis Circonias",
+      "categoria": "pulseras",
+      "material": "Plata 925 bañada en oro",
+      "piedra": "Circonia",
+      "precio": 390000,
+      "estado": "nuevo",
+      "stock": 8,
+      "vendedor": "Brillo Urbano",
+      "ciudad": "Medellín",
+      "descripcion": "Pulsera tipo tennis con circonias engastadas y cierre de seguridad. Baño de oro de 3 micras.",
+      "destacado": false
+    },
+    {
+      "id": 4,
+      "imagen": "img/productos/aretes-esmeralda.svg",
+      "nombre": "Aretes Esmeralda Colombiana",
+      "categoria": "aretes",
+      "material": "Oro 18k",
+      "piedra": "Esmeralda natural",
+      "precio": 3200000,
+      "estado": "nuevo",
+      "stock": 1,
+      "vendedor": "Esmeraldas Muzo",
+      "ciudad": "Bogotá",
+      "descripcion": "Aretes colgantes con esmeraldas colombianas naturales talla pera, montadas en oro de 18k. Certificado de origen incluido.",
+      "destacado": true
+    },
+    {
+      "id": 5,
+      "imagen": "img/productos/reloj-vintage.svg",
+      "nombre": "Reloj Automático Vintage 1978",
+      "categoria": "relojes",
+      "material": "Acero inoxidable",
+      "piedra": "Cristal de zafiro",
+      "precio": 2400000,
+      "estado": "usado",
+      "stock": 1,
+      "vendedor": "Carlos M.",
+      "ciudad": "Barranquilla",
+      "descripcion": "Reloj automático de colección en excelente estado, recién revisado por relojero. Correa de cuero nueva.",
+      "destacado": false
+    },
+    {
+      "id": 6,
+      "imagen": "img/productos/cadena-cubana.svg",
+      "nombre": "Cadena Cubana Oro 14k",
+      "categoria": "collares",
+      "material": "Oro 14k",
+      "piedra": "Sin piedra",
+      "precio": 5600000,
+      "estado": "nuevo",
+      "stock": 3,
+      "vendedor": "Joyería Aurora",
+      "ciudad": "Bogotá",
+      "descripcion": "Cadena eslabón cubano de 6 mm en oro amarillo 14k. Largo de 50 cm y cierre de caja con seguro.",
+      "destacado": true
+    },
+    {
+      "id": 7,
+      "imagen": "img/productos/argollas-oro-rosa.svg",
+      "nombre": "Argollas Clásicas Oro Rosa",
+      "categoria": "aretes",
+      "material": "Oro rosa 18k",
+      "piedra": "Sin piedra",
+      "precio": 1250000,
+      "estado": "nuevo",
+      "stock": 6,
+      "vendedor": "Taller Vektor",
+      "ciudad": "Bogotá",
+      "descripcion": "Argollas medianas de 25 mm en oro rosa de 18 quilates. Ligeras y cómodas para uso diario.",
+      "destacado": false
+    },
+    {
+      "id": 8,
+      "imagen": "img/productos/anillo-zafiro.svg",
+      "nombre": "Anillo Zafiro Heredado",
+      "categoria": "anillos",
+      "material": "Oro blanco 18k",
+      "piedra": "Zafiro azul 1.2 ct",
+      "precio": 3900000,
+      "estado": "usado",
+      "stock": 1,
+      "vendedor": "María P.",
+      "ciudad": "Bucaramanga",
+      "descripcion": "Anillo de zafiro azul con pequeños diamantes laterales. Pieza heredada, en perfecto estado y con avalúo reciente.",
+      "destacado": true
+    },
+    {
+      "id": 9,
+      "imagen": "img/productos/esclava-oro.svg",
+      "nombre": "Pulsera Esclava Oro 18k",
+      "categoria": "pulseras",
+      "material": "Oro 18k",
+      "piedra": "Sin piedra",
+      "precio": 2100000,
+      "estado": "nuevo",
+      "stock": 4,
+      "vendedor": "Joyería Aurora",
+      "ciudad": "Bogotá",
+      "descripcion": "Esclava rígida con placa personalizable para grabado. Oro amarillo de 18 quilates.",
+      "destacado": false
+    },
+    {
+      "id": 10,
+      "imagen": "img/productos/reloj-dama.svg",
+      "nombre": "Reloj Clásico Dorado Dama",
+      "categoria": "relojes",
+      "material": "Acero bañado en oro",
+      "piedra": "Cristal mineral",
+      "precio": 890000,
+      "estado": "nuevo",
+      "stock": 7,
+      "vendedor": "Tiempo Fino",
+      "ciudad": "Medellín",
+      "descripcion": "Reloj de cuarzo para dama con caja de 28 mm y correa tipo malla milanesa. Resistente al agua.",
+      "destacado": false
+    },
+    {
+      "id": 11,
+      "imagen": "img/productos/topos-diamante.svg",
+      "nombre": "Topos Diamante Lab-Grown",
+      "categoria": "aretes",
+      "material": "Oro blanco 14k",
+      "piedra": "Diamante de laboratorio 0.50 ct",
+      "precio": 2750000,
+      "estado": "nuevo",
+      "stock": 3,
+      "vendedor": "Lumina Lab",
+      "ciudad": "Bogotá",
+      "descripcion": "Topos de diamante cultivado en laboratorio, 0.25 ct cada uno, con cierre de rosca de seguridad.",
+      "destacado": true
+    },
+    {
+      "id": 12,
+      "imagen": "img/productos/dije-corazon.svg",
+      "nombre": "Dije Corazón Plata 925",
+      "categoria": "collares",
+      "material": "Plata 925",
+      "piedra": "Circonia",
+      "precio": 185000,
+      "estado": "nuevo",
+      "stock": 15,
+      "vendedor": "Brillo Urbano",
+      "ciudad": "Medellín",
+      "descripcion": "Collar con dije de corazón y circonia central. Cadena veneciana de 45 cm. Ideal para regalar.",
+      "destacado": false
+    }
+  ],
+  "testimonios": [
+    {
+      "nombre": "Laura G.",
+      "rol": "Compradora",
+      "texto": "Compré mi anillo de compromiso en Vektor. Llegó con certificado y el vendedor respondió todas mis dudas.",
+      "estrellas": 5
+    },
+    {
+      "nombre": "Andrés R.",
+      "rol": "Vendedor",
+      "texto": "Vendí el reloj de mi abuelo en tres días y a un precio justo. Publicar fue muy sencillo.",
+      "estrellas": 5
+    },
+    {
+      "nombre": "Camila T.",
+      "rol": "Compradora",
+      "texto": "Me encantó poder filtrar por material y estado. Encontré aretes de esmeralda a muy buen precio.",
+      "estrellas": 4
+    }
+  ]
+  ,
+  "opciones": {
+    "metales": [
+      { "id": "oro", "nombre": "Oro" },
+      { "id": "plata", "nombre": "Plata" },
+      { "id": "acero", "nombre": "Acero" }
+    ],
+    "precios": [
+      { "id": "hasta500", "nombre": "Hasta $ 500.000", "max": 500000 },
+      { "id": "500a2000", "nombre": "$ 500.000 a $ 2.000.000", "min": 500000, "max": 2000000 },
+      { "id": "mas2000", "nombre": "Más de $ 2.000.000", "min": 2000000 }
+    ]
+  },
+  "menus": {
+    "principal": [
+      {
+        "id": "comprar",
+        "etiqueta": "Comprar",
+        "tipo": "mega",
+        "columnas": [
+          {
+            "titulo": "Por categoría",
+            "enlaces": [
+              { "etiqueta": "Anillos", "filtro": { "categoria": "anillos" } },
+              { "etiqueta": "Collares", "filtro": { "categoria": "collares" } },
+              { "etiqueta": "Pulseras", "filtro": { "categoria": "pulseras" } },
+              { "etiqueta": "Aretes", "filtro": { "categoria": "aretes" } },
+              { "etiqueta": "Relojes", "filtro": { "categoria": "relojes" } },
+              { "etiqueta": "Ver todo el catálogo", "filtro": { "categoria": "todas" } }
+            ]
+          },
+          {
+            "titulo": "Por material",
+            "enlaces": [
+              { "etiqueta": "Oro", "filtro": { "metal": "oro" } },
+              { "etiqueta": "Plata", "filtro": { "metal": "plata" } },
+              { "etiqueta": "Acero", "filtro": { "metal": "acero" } }
+            ]
+          },
+          {
+            "titulo": "Por precio",
+            "enlaces": [
+              { "etiqueta": "Hasta $ 500.000", "filtro": { "precio": "hasta500" } },
+              { "etiqueta": "$ 500.000 a $ 2.000.000", "filtro": { "precio": "500a2000" } },
+              { "etiqueta": "Más de $ 2.000.000", "filtro": { "precio": "mas2000" } }
+            ]
+          },
+          {
+            "titulo": "Colecciones",
+            "enlaces": [
+              { "etiqueta": "Esmeraldas colombianas", "filtro": { "busqueda": "esmeralda" } },
+              { "etiqueta": "Diamantes", "filtro": { "busqueda": "diamante" }, "insignia": "Popular" },
+              { "etiqueta": "Perlas cultivadas", "filtro": { "busqueda": "perla" } },
+              { "etiqueta": "Segunda mano", "filtro": { "estado": "usado" }, "insignia": "Únicas" },
+              { "etiqueta": "Solo piezas nuevas", "filtro": { "estado": "nuevo" } }
+            ]
+          }
+        ],
+        "destacado": {
+          "titulo": "Esmeraldas colombianas",
+          "texto": "Piedras naturales con certificado de origen.",
+          "imagen": "img/productos/aretes-esmeralda.svg",
+          "filtro": { "busqueda": "esmeralda" }
+        }
+      },
+      {
+        "id": "vender",
+        "etiqueta": "Vender",
+        "tipo": "lista",
+        "enlaces": [
+          { "etiqueta": "Publicar una joya", "descripcion": "Súbela en minutos", "href": "#vender" },
+          { "etiqueta": "Cómo funciona", "descripcion": "Del anuncio al pago", "href": "#como-funciona" },
+          { "etiqueta": "Comisiones y pagos", "descripcion": "Solo cobramos al vender", "href": "#faq" }
+        ]
+      },
+      {
+        "id": "ayuda",
+        "etiqueta": "Ayuda",
+        "tipo": "lista",
+        "enlaces": [
+          { "etiqueta": "Preguntas frecuentes", "descripcion": "Respuestas rápidas", "href": "#faq" },
+          { "etiqueta": "Envíos asegurados", "descripcion": "Costos y tiempos", "href": "#faq" },
+          { "etiqueta": "Autenticidad", "descripcion": "Cómo verificamos cada pieza", "href": "#faq" },
+          { "etiqueta": "Escríbenos", "descripcion": "hola@vektor.co", "href": "mailto:hola@vektor.co" }
+        ]
+      },
+      {
+        "id": "comunidad",
+        "etiqueta": "Comunidad",
+        "tipo": "lista",
+        "enlaces": [
+          { "etiqueta": "Opiniones", "descripcion": "Lo que dicen compradores y vendedores", "href": "#opiniones" },
+          { "etiqueta": "Vendedores verificados", "descripcion": "Quiénes están detrás de cada pieza", "href": "#como-funciona" }
+        ]
+      }
+    ],
+    "pie": [
+      {
+        "titulo": "Comprar",
+        "enlaces": [
+          { "etiqueta": "Anillos", "filtro": { "categoria": "anillos" } },
+          { "etiqueta": "Collares", "filtro": { "categoria": "collares" } },
+          { "etiqueta": "Pulseras", "filtro": { "categoria": "pulseras" } },
+          { "etiqueta": "Aretes", "filtro": { "categoria": "aretes" } },
+          { "etiqueta": "Relojes", "filtro": { "categoria": "relojes" } }
+        ]
+      },
+      {
+        "titulo": "Vender",
+        "enlaces": [
+          { "etiqueta": "Publicar una joya", "href": "#vender" },
+          { "etiqueta": "Cómo funciona", "href": "#como-funciona" },
+          { "etiqueta": "Comisiones y pagos", "href": "#faq" }
+        ]
+      },
+      {
+        "titulo": "Ayuda",
+        "enlaces": [
+          { "etiqueta": "Preguntas frecuentes", "href": "#faq" },
+          { "etiqueta": "Envíos asegurados", "href": "#faq" },
+          { "etiqueta": "Autenticidad", "href": "#faq" },
+          { "etiqueta": "hola@vektor.co", "href": "mailto:hola@vektor.co" }
+        ]
+      },
+      {
+        "titulo": "Vektor",
+        "enlaces": [
+          { "etiqueta": "Opiniones", "href": "#opiniones" },
+          { "etiqueta": "Inicio", "href": "#inicio" }
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "pregunta": "¿Cómo sé que una joya es auténtica?",
+      "respuesta": "Las piezas con piedras o metales preciosos incluyen certificado o avalúo. Revisamos cada publicación antes de mostrarla y puedes preguntar al vendedor por más detalles desde la ficha de la pieza."
+    },
+    {
+      "pregunta": "¿Cuánto cuesta vender en Vektor?",
+      "respuesta": "Publicar es gratis. Solo se cobra una comisión del 8% cuando la pieza se vende."
+    },
+    {
+      "pregunta": "¿Cómo funciona el envío?",
+      "respuesta": "Cada pieza viaja asegurada y se entrega con firma. El envío cuesta $ 25.000 y es gratis en compras desde $ 1.000.000."
+    },
+    {
+      "pregunta": "¿Cuándo recibe el vendedor su pago?",
+      "respuesta": "El pago queda protegido y se libera cuando el comprador confirma que recibió la pieza tal como se describió."
+    },
+    {
+      "pregunta": "¿Puedo devolver una joya?",
+      "respuesta": "Sí, si la pieza no coincide con la descripción de la publicación. Escríbenos dentro de los 5 días hábiles siguientes a la entrega."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre nuevo y usado?",
+      "respuesta": "Nuevo significa sin uso previo y con su empaque original. Usado son piezas de segunda mano; cada publicación describe su estado y los vendedores indican si fueron revisadas."
+    },
+    {
+      "pregunta": "¿Cómo se fija el precio de una joya?",
+      "respuesta": "Lo define el vendedor. Recomendamos basarse en un avalúo reciente y en el precio del metal el día de la publicación."
+    },
+    {
+      "pregunta": "¿Con qué medios puedo pagar?",
+      "respuesta": "En esta versión de demostración el pago es simulado. En la versión final se conectará una pasarela con tarjeta, PSE y transferencia."
+    }
+  ]
+}
